@@ -1,16 +1,20 @@
 # Joshua Houghton - CS 499 ePortfolio
 
-This repository contains a GitHub Pages ePortfolio for CS 499 Computer Science Capstone.
+This repository contains the GitHub Pages ePortfolio for CS 499 Computer Science Capstone.
 
-## Pages Included
+## Included Coursework
 
-- `index.html` - Homepage and introduction
-- `artifacts.html` - Artifact overview and enhancement plan
-- `code-review.html` - Code review video placeholder and topics
-- `narratives.html` - Enhancement narrative placeholders
-- `professional-self-assessment.html` - Professional self-assessment placeholder
-- `assets/css/styles.css` - Site styling
+- Code review of the original CS 320 contact, task, and appointment service project
+- Software design and engineering enhancement
+- Algorithms and data structures enhancement
+- SQLite/JDBC database enhancement
+- Enhancement narratives and JUnit test evidence
+- Professional self-assessment page reserved for the final course assignment
 
-## Publishing
+## Pages
 
-Upload these files to a GitHub repository, then enable GitHub Pages from the `main` branch and root folder.
+- `index.html` - Course ePortfolio overview and progress
+- `artifacts.html` - Original and enhanced technical artifact downloads
+- `code-review.html` - Code review summary and video status
+- `narratives.html` - Enhancement narrative downloads
+- `professional-self-assessment.html` - Final self-assessment status

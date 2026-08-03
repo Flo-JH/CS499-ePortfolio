@@ -7,72 +7,30 @@
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
-  <header>
-    <div class="header-inner">
-      <h1>Joshua Houghton</h1>
-      <p>CS 499 Computer Science Capstone ePortfolio</p>
-      <p>Programming • Apps • Practical Software Tools • 3D Printing Workflows • Streaming Technology</p>
-    </div>
-  </header>
-
-  <nav>
-    <div class="nav-inner">
-        <a href="index.html" class="active">Home</a>
-        <a href="artifacts.html" class="">Artifacts</a>
-        <a href="code-review.html" class="">Code Review</a>
-        <a href="narratives.html" class="">Narratives</a>
-        <a href="professional-self-assessment.html" class="">Professional Self-Assessment</a>
-    </div>
-  </nav>
-
+  <header><div class="header-inner">
+    <h1>Joshua Houghton</h1>
+    <p>CS 499 Computer Science Capstone ePortfolio</p>
+    <p>Programming • Apps • Practical Software Tools • 3D Printing Workflows • Streaming Technology</p>
+  </div></header>
+  <nav><div class="nav-inner">
+    <a href="index.html" class="active">Home</a><a href="artifacts.html">Artifacts</a><a href="code-review.html">Code Review</a><a href="narratives.html">Narratives</a><a href="professional-self-assessment.html">Professional Self-Assessment</a>
+  </div></nav>
   <main>
     <section class="hero">
       <h2>Welcome</h2>
-      <p>
-        My name is Joshua Houghton, and this ePortfolio represents my work in the Computer Science Capstone.
-        My interest in computer science started with programming and learning how different languages work.
-        I am especially interested in practical technology that connects to streaming, apps, 3D printing, and tools
-        that solve real problems.
-      </p>
-      <p>
-        This portfolio shows my growth across software engineering and design, algorithms and data structures,
-        and databases. The goal is to take existing coursework and improve it into stronger, cleaner, more useful
-        artifacts that demonstrate the skills I have built throughout the Computer Science program.
-      </p>
+      <p>My name is Joshua Houghton, and this ePortfolio documents my work in the CS 499 Computer Science Capstone. My interest in computer science began with programming and learning how different languages work. I am especially interested in practical technology connected to apps, streaming, 3D printing, troubleshooting, and tools that solve real problems.</p>
+      <p>The portfolio follows one CS 320 service-based Java artifact as it develops through three enhancement categories: software design and engineering, algorithms and data structures, and databases. Each stage builds on the previous work so the final artifact shows a clear progression rather than three unrelated projects.</p>
     </section>
-
     <section>
-      <h2>Portfolio Focus</h2>
+      <h2>Completed Enhancement Progress</h2>
       <div class="grid">
-        <div class="card">
-          <h3>Software Engineering and Design</h3>
-          <p>Refactoring an existing application into a cleaner structure with better validation, improved separation of responsibilities, and stronger test coverage.</p>
-        </div>
-        <div class="card">
-          <h3>Algorithms and Data Structures</h3>
-          <p>Adding better search, sorting, and data organization features using appropriate structures such as hash maps, lists, and priority-based ordering.</p>
-        </div>
-        <div class="card">
-          <h3>Databases</h3>
-          <p>Extending the application with persistent storage through a lightweight database, table design, CRUD operations, and safer query handling.</p>
-        </div>
+        <article class="card"><span class="status complete">Completed</span><h3>Software Design and Engineering</h3><p>Refactored the original contact, task, and appointment services into a cleaner layered design with reusable validation, repositories, consistent behavior, and expanded tests.</p><p><strong>Verification:</strong> 42 of 42 JUnit tests passed.</p></article>
+        <article class="card"><span class="status complete">Completed</span><h3>Algorithms and Data Structures</h3><p>Added search, sorting, filtering, task status handling, date-range operations, and priority-based appointment retrieval while retaining hash maps for efficient ID lookup.</p><p><strong>Verification:</strong> 56 of 56 JUnit tests passed.</p></article>
+        <article class="card"><span class="status complete">Completed</span><h3>Databases</h3><p>Added SQLite persistence through JDBC, repository classes, table schemas, CRUD operations, prepared statements, and database-specific tests.</p><p><strong>Verification:</strong> 65 of 65 JUnit tests passed.</p></article>
       </div>
     </section>
-
-    <section class="callout">
-      <h2>Career Connection</h2>
-      <p>
-        My goal is to demonstrate skills that connect to practical software development, secure application design,
-        troubleshooting, and the type of programming work used in real technology environments.
-      </p>
-    </section>
-
+    <section class="callout"><h2>Portfolio Organization</h2><p>The <a href="artifacts.html">Artifacts</a> page contains the original and enhanced technical files. The <a href="narratives.html">Narratives</a> page contains the written reflections for each enhancement. The <a href="code-review.html">Code Review</a> page summarizes the review that established the enhancement plan.</p></section>
   </main>
-
-  <footer>
-    <div class="footer-inner">
-      <p>&copy; 2026 Joshua Houghton. Created for CS 499 at Southern New Hampshire University.</p>
-    </div>
-  </footer>
+  <footer><div class="footer-inner"><p>&copy; 2026 Joshua Houghton. Created for CS 499 at Southern New Hampshire University.</p></div></footer>
 </body>
 </html>

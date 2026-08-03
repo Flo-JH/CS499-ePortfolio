@@ -1,85 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Artifacts | Joshua Houghton</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
-</head>
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Artifacts | Joshua Houghton</title><link rel="stylesheet" href="assets/css/styles.css" /></head>
 <body>
-  <header>
-    <div class="header-inner">
-      <h1>Joshua Houghton</h1>
-      <p>CS 499 Computer Science Capstone ePortfolio</p>
-      <p>Programming • Apps • Practical Software Tools • 3D Printing Workflows • Streaming Technology</p>
-    </div>
-  </header>
-
-  <nav>
-    <div class="nav-inner">
-        <a href="index.html" class="">Home</a>
-        <a href="artifacts.html" class="active">Artifacts</a>
-        <a href="code-review.html" class="">Code Review</a>
-        <a href="narratives.html" class="">Narratives</a>
-        <a href="professional-self-assessment.html" class="">Professional Self-Assessment</a>
-    </div>
-  </nav>
-
-  <main>
-    <section class="hero">
-      <h2>Artifacts</h2>
-      <p>
-        This page contains the planned artifacts used for the CS 499 ePortfolio.
-        The current plan is to use one main service-based application and enhance it across all three required categories.
-      </p>
-    </section>
-
-    <section>
-      <h2>Artifact One: Service-Based Management Application</h2>
-      <div class="card">
-        <p><strong>Origin:</strong> Previous Computer Science coursework, likely based on CS 320 Software Testing, Automation, and Quality Assurance.</p>
-        <p>
-          The original artifact includes object-oriented service classes used to manage records such as contacts,
-          tasks, or appointments. The artifact is a good fit because it can be improved through better design,
-          stronger data handling, and persistent storage.
-        </p>
-        <p>
-          <span class="badge">Software Engineering and Design</span>
-          <span class="badge">Algorithms and Data Structures</span>
-          <span class="badge">Databases</span>
-        </p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Planned Enhancement Summary</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Category One</h3>
-          <p>Refactor the application into model, service, validation, and repository layers.</p>
-        </div>
-        <div class="card">
-          <h3>Category Two</h3>
-          <p>Add search and sorting features using hash maps, lists, and priority queues.</p>
-        </div>
-        <div class="card">
-          <h3>Category Three</h3>
-          <p>Add SQLite database storage with CRUD operations and prepared statements.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="placeholder">
-      <h2>To Add Later</h2>
-      <p>Add links to the original code, enhanced code, and completed artifact files after they are uploaded to GitHub.</p>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="footer-inner">
-      <p>&copy; 2026 Joshua Houghton. Created for CS 499 at Southern New Hampshire University.</p>
-    </div>
-  </footer>
-</body>
-</html>
+<header><div class="header-inner"><h1>Joshua Houghton</h1><p>CS 499 Computer Science Capstone ePortfolio</p><p>Programming • Apps • Practical Software Tools • 3D Printing Workflows • Streaming Technology</p></div></header>
+<nav><div class="nav-inner"><a href="index.html">Home</a><a href="artifacts.html" class="active">Artifacts</a><a href="code-review.html">Code Review</a><a href="narratives.html">Narratives</a><a href="professional-self-assessment.html">Professional Self-Assessment</a></div></nav>
+<main>
+<section class="hero"><h2>Technical Artifact</h2><p>The ePortfolio uses one artifact from CS 320 Software Testing, Automation, and Quality Assurance. The original Java project manages contacts, tasks, and appointments through model classes, service classes, validation rules, in-memory storage, and JUnit tests. The same artifact was progressively enhanced in all three CS 499 categories.</p><p><span class="badge">Software Design and Engineering</span><span class="badge">Algorithms and Data Structures</span><span class="badge">SQLite Databases</span></p></section>
+<section><h2>Original Artifact</h2><div class="card"><h3>CS 320 Project One</h3><p>The starting artifact contains the original contact, task, and appointment classes and tests before the CS 499 enhancements.</p><a class="button" href="artifacts/CS320_Project_One_Original.zip" download>Download Original Artifact</a></div></section>
+<section><h2>Enhancement Progression</h2><div class="stack">
+<article class="card"><span class="step">Enhancement One</span><h3>Software Design and Engineering</h3><p>The first enhancement introduced repository abstractions, reusable validation utilities, improved separation of responsibilities, more consistent error handling, and expanded JUnit coverage.</p><p><strong>Test result:</strong> 42 tests passed with no errors or failures.</p><div class="actions"><a class="button" href="artifacts/Houghton_CS499_Milestone_Two_Artifact_Final.zip" download>Download Milestone Two Artifact</a><a class="text-link" href="evidence/milestone-two-42-tests.png">View test evidence</a></div></article>
+<article class="card"><span class="step">Enhancement Two</span><h3>Algorithms and Data Structures</h3><p>The second enhancement added record searches, sorted output, task filtering and status handling, date-range appointment filtering, and priority queue support for upcoming appointments. Hash maps remain in use for direct ID lookup.</p><p><strong>Test result:</strong> 56 tests passed with no errors or failures.</p><div class="actions"><a class="button" href="artifacts/Houghton_CS499_Milestone_Three_Artifact.zip" download>Download Milestone Three Artifact</a><a class="text-link" href="evidence/milestone-three-56-tests.png">View test evidence</a></div></article>
+<article class="card"><span class="step">Enhancement Three</span><h3>SQLite Database Integration</h3><p>The final enhancement added actual SQLite persistence using JDBC. It includes database schemas, repository implementations, prepared statements, CRUD operations, Maven dependency management, and database-focused tests.</p><p><strong>Test result:</strong> 65 tests passed with no errors or failures.</p><div class="actions"><a class="button" href="artifacts/Houghton_CS499_Milestone_Four_SQLite_Artifact.zip" download>Download Final SQLite Artifact</a><a class="text-link" href="evidence/milestone-four-65-tests.png">View test evidence</a></div></article>
+</div></section>
+<section class="callout"><h2>Continuity Across Categories</h2><p>Each enhancement preserves the earlier work. The final SQLite version includes the software engineering improvements and the algorithm/data structure features, giving the ePortfolio one continuous artifact that demonstrates growth across the course.</p></section>
+</main><footer><div class="footer-inner"><p>&copy; 2026 Joshua Houghton. Created for CS 499 at Southern New Hampshire University.</p></div></footer>
+</body></html>

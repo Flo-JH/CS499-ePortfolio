@@ -18,3 +18,8 @@ This repository contains the GitHub Pages ePortfolio for CS 499 Computer Science
 - `code-review.html` - Code review summary and video status
 - `narratives.html` - Enhancement narrative downloads
 - `professional-self-assessment.html` - Final self-assessment status
+
+
+## Code Review Video
+
+Unlisted YouTube video: https://youtu.be/HsP9xjnxpks
